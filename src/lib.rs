@@ -41,7 +41,7 @@
 //! ```
 //!
 //! The decoder, encoder, and all helper types remain available; only
-//! [`register`] (the framework glue) is feature-gated.
+//! `register` (the framework glue) is feature-gated.
 
 #![forbid(unsafe_code)]
 #![warn(missing_debug_implementations)]
