@@ -809,7 +809,7 @@ pub struct MaterialUnlit {}
 
 /// `KHR_materials_emissive_strength` extension object — a single
 /// `emissiveStrength` scalar that multiplies the core material's
-/// emissive value, allowing emission above the [0,1] clamp for HDR
+/// emissive value, allowing emission above the `[0,1]` clamp for HDR
 /// rendering. Per the spec §Parameters the field is optional with a
 /// default of `1.0`. See
 /// `docs/3d/gltf/extensions/KHR_materials_emissive_strength.md`.

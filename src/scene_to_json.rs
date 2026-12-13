@@ -52,7 +52,7 @@ pub struct EncodeOptions {
     /// `KHR_meshopt_compression` (INDICES mode): the uncompressed BIN
     /// buffer becomes a fallback buffer, a second buffer carries the
     /// compressed payloads, and each compressed bufferView gains the
-    /// descriptor. See [`compress_meshopt_indices`]. Only meaningful for
+    /// descriptor. See `compress_meshopt_indices`. Only meaningful for
     /// the JSON-embedded flavour (GLB carries a single BIN chunk).
     pub meshopt_compress_indices: bool,
 }

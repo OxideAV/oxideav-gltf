@@ -2,7 +2,7 @@
 //! image bytes by an `(offset, length)` slice into a `.glb` BIN chunk
 //! (or any owned byte buffer).
 //!
-//! Why not just clone the bytes into [`InMemoryAsset`]? Because BIN
+//! Why not just clone the bytes into [`InMemoryAsset`](oxideav_mesh3d::asset::InMemoryAsset)? Because BIN
 //! chunks routinely pin tens of megabytes of textures, and a single
 //! `Arc<Vec<u8>>` shared between every `BufferViewAsset` lets the
 //! decoder hand out cheap views into it without copying. Each

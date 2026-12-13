@@ -112,7 +112,7 @@ pub fn decode(
 ///
 /// When `filter` is one of the four Appendix B filters, the raw input is
 /// first transformed by the matching **forward** filter (see
-/// [`apply_forward_filter`]) and the filtered bytes are then ATTRIBUTES-
+/// `apply_forward_filter`) and the filtered bytes are then ATTRIBUTES-
 /// compressed, so that `decode(.., filter, ..)` reconstructs the caller's
 /// high-level data within the spec's per-filter tolerance (exact for
 /// EXPONENTIAL; 1 ULP for OCTAHEDRAL / QUATERNION / COLOR). Filters are

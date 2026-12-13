@@ -67,7 +67,7 @@ pub const ATTR_QUANT_KEY: &str = "__attr_quant";
 /// attribute has no entry.
 pub const MORPH_ATTR_QUANT_KEY: &str = "__morph_attr_quant";
 
-/// Public re-export of [`base_attr_key`] for callers outside the
+/// Public re-export of `base_attr_key` for callers outside the
 /// quantization module that need the un-indexed key
 /// (`TEXCOORD_0` / `TEXCOORD_1` → `TEXCOORD`, etc.). The base lookup
 /// is otherwise private.

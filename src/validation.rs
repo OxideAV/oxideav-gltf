@@ -4020,7 +4020,7 @@ pub fn validate_cameras(cameras: &[Camera]) -> Result<()> {
 /// * **§5.1.6 / §3.6.2.1 (`accessor.normalized`)** — "This property
 ///   MUST NOT be set to `true` for accessors with `FLOAT` or
 ///   `UNSIGNED_INT` component type" (`AccessorNormalizedComponentType`).
-///   Normalization is the integer→[0,1]/[-1,1] decode, which is
+///   Normalization is the integer→`[0,1]`/`[-1,1]` decode, which is
 ///   undefined for a float (already real-valued) and for a 32-bit
 ///   unsigned int (no §3.6.2.2 dequantisation row exists for it).
 /// * **§3.6.2.5 (Accessor Bounds)** — "The length of these arrays MUST
